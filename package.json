@@ -1,0 +1,26 @@
+{
+  "name": "antigravity-token-usage",
+  "version": "1.0.0",
+  "description": "Antigravity MCP App plugin displaying local token usage and cache hit rates for each model.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "orgoaz <https://github.com/orgoaz>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/orgoaz/antigravity-token-usage.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "esbuild": "^0.27.0",
+    "zod": "^4.0.0"
+  }
+}

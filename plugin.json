@@ -1,0 +1,21 @@
+{
+  "name": "token-usage",
+  "displayName": "Token Usage",
+  "description": "Interactive Antigravity side pane and sidebar panel displaying local token usage, cache hit rates, and model, daily, and conversation breakdowns.",
+  "version": "1.0.0",
+  "author": {
+    "name": "orgoaz",
+    "url": "https://github.com/orgoaz"
+  },
+  "homepage": "https://github.com/orgoaz/antigravity-token-usage",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/orgoaz/antigravity-token-usage"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Token Usage panel",
+    "Show my token usage by model for the last 7 days",
+    "Compare cache hit rate and output tokens across my models"
+  ]
+}
